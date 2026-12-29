@@ -10,7 +10,7 @@ v1.0, drafted 2026-12-28.
 | Field | Status | Fill with |
 |---|---|---|
 | `<WEBSITE_URL>` | TODO | GitHub repo or project page (optional field on the portal). |
-| `<SUPPORT_URL>` | TODO (task #17 — fill once repo created) | `https://github.com/theSmaw/sailor/blob/main/SUPPORT.md` once the repo exists. |
+| `<SUPPORT_URL>` | TODO (task #17 — fill once repo created) | `https://github.com/theSmaw/Sailor/blob/main/SUPPORT.md` once the repo exists. |
 | `<PRIVACY_URL>` | TODO | Public HTTPS URL of `PRIVACY.md` once GitHub Pages is live. |
 
 Donation link is **not** included in v1.0 per the decision in PUBLISHING.md §6. Keep it in the GitHub README; revisit for v1.1.

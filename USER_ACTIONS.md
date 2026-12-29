@@ -13,7 +13,7 @@ side.
 
 ---
 
-## 1. GitHub: create the public repo `theSmaw/sailor` ☐
+## 1. GitHub: create the public repo `theSmaw/Sailor` ☐
 
 **Why only you:** your account.
 
@@ -26,7 +26,7 @@ side.
    git status            # <- review before committing!
    git commit -m "Initial import: Sailor v1.0"
    git branch -M main
-   git remote add origin git@github.com:theSmaw/sailor.git
+   git remote add origin git@github.com:theSmaw/Sailor.git
    git push -u origin main
    ```
 3. **Before pushing: confirm `git status` does NOT list `developer_key.der` or `developer_key.pem`.** The `.gitignore` I added should keep both out, but check anyway — a leaked private key lets anyone sign apps as you.
@@ -40,12 +40,12 @@ side.
 **Why only you:** your repo settings.
 
 **Steps:**
-1. `theSmaw/sailor` → Settings → Pages.
+1. `theSmaw/Sailor` → Settings → Pages.
 2. Source: **Deploy from a branch** → **main** → **/(root)** → Save.
 3. Wait ~1-2 min, then verify these URLs load:
-   - `https://thesmaw.github.io/sailor/FAQ`
-   - `https://thesmaw.github.io/sailor/PRIVACY`
-   - `https://thesmaw.github.io/sailor/SUPPORT`
+   - `https://thesmaw.github.io/Sailor/FAQ`
+   - `https://thesmaw.github.io/Sailor/PRIVACY`
+   - `https://thesmaw.github.io/Sailor/SUPPORT`
 
 **Unlocks:** final URLs for the store listing (step 4).
 
@@ -65,11 +65,11 @@ Edit [`STORE_LISTING.md`](STORE_LISTING.md), replacing:
 
 | Placeholder | Fill with |
 |---|---|
-| `<WEBSITE_URL>` | `https://github.com/theSmaw/sailor` |
-| `<PRIVACY_URL>` | `https://thesmaw.github.io/sailor/PRIVACY` |
-| `<SUPPORT_URL>` | `https://thesmaw.github.io/sailor/SUPPORT` |
+| `<WEBSITE_URL>` | `https://github.com/theSmaw/Sailor` |
+| `<PRIVACY_URL>` | `https://thesmaw.github.io/Sailor/PRIVACY` |
+| `<SUPPORT_URL>` | `https://thesmaw.github.io/Sailor/SUPPORT` |
 
-Also edit [`PRIVACY.md`](PRIVACY.md) — fill in `<SUPPORT_URL>` (same value as above) and the "Canonical URL" line (`https://thesmaw.github.io/sailor/PRIVACY`).
+Also edit [`PRIVACY.md`](PRIVACY.md) — fill in `<SUPPORT_URL>` (same value as above) and the "Canonical URL" line (`https://thesmaw.github.io/Sailor/PRIVACY`).
 
 ---
 

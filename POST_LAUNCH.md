@@ -13,7 +13,7 @@ This document reflects both.
 
 | Interval | What to check | Where | Time |
 |---|---|---|---|
-| **Weekly** | Ratings + reviews. Install count trend. New GitHub issues. | [CIQ developer dashboard](https://apps.garmin.com/en-US/developer/) + `theSmaw/sailor` issues | 15 min |
+| **Weekly** | Ratings + reviews. Install count trend. New GitHub issues. | [CIQ developer dashboard](https://apps.garmin.com/en-US/developer/) + `theSmaw/Sailor` issues | 15 min |
 | **Monthly** | Issue themes. Decide if a patch release is warranted. | GitHub issues grouped by `bug` / `tide` / `enhancement` label | 30 min |
 | **Quarterly** | v1.1 scope decision — see §5. | This doc's "v1.1 candidate" section | 1 h |
 

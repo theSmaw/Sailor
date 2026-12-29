@@ -17,7 +17,7 @@ behaviour and are faster to fix from the FAQ than from support.
 
 Bug reports and feature requests go through GitHub Issues:
 
-→ **<https://github.com/theSmaw/sailor/issues/new/choose>**
+→ **<https://github.com/theSmaw/Sailor/issues/new/choose>**
 
 You'll be prompted to pick a template (bug report, tide question, or
 feature request). The bug template asks for four things — please fill

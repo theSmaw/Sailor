@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Thanks for taking the time to file a bug report.
-        Please check the [FAQ](https://github.com/theSmaw/sailor/blob/main/FAQ.md) first — most tide and sun questions are already answered there.
+        Please check the [FAQ](https://github.com/theSmaw/Sailor/blob/main/FAQ.md) first — most tide and sun questions are already answered there.
   - type: input
     id: watch-model
     attributes:

@@ -8,9 +8,9 @@ body:
       value: |
         The tide sub-dial has three error glyphs. Please check the matching FAQ entry first — most "tide not working" questions are already answered:
 
-        - **Key icon** → [The tide dial shows a key icon](https://github.com/theSmaw/sailor/blob/main/FAQ.md#the-tide-dial-shows-a-key-icon-what-do-i-do)
-        - **Wave icon** → [The tide dial shows a wave icon](https://github.com/theSmaw/sailor/blob/main/FAQ.md#the-tide-dial-shows-a-wave-icon)
-        - **Hourglass icon** → [The tide dial shows an hourglass icon](https://github.com/theSmaw/sailor/blob/main/FAQ.md#the-tide-dial-shows-an-hourglass-icon)
+        - **Key icon** → [The tide dial shows a key icon](https://github.com/theSmaw/Sailor/blob/main/FAQ.md#the-tide-dial-shows-a-key-icon-what-do-i-do)
+        - **Wave icon** → [The tide dial shows a wave icon](https://github.com/theSmaw/Sailor/blob/main/FAQ.md#the-tide-dial-shows-a-wave-icon)
+        - **Hourglass icon** → [The tide dial shows an hourglass icon](https://github.com/theSmaw/Sailor/blob/main/FAQ.md#the-tide-dial-shows-an-hourglass-icon)
 
         If the FAQ didn't answer it, please fill in the fields below.
   - type: dropdown
