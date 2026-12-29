@@ -1,0 +1,11 @@
+<strings>
+    <string id="AppName">Sailor</string>
+    <string id="ApiKeyTitle">Stormglass API Key</string>
+    <string id="ApiKeyPrompt">Optional — needed only for the tide sub-dial. Tides come from stormglass.io. To enable: sign up at stormglass.io, copy your API key, paste it here, then tap Save. Without a key the tide sub-dial shows a key icon.</string>
+    <string id="UseManualLocTitle">Use Manual Location</string>
+    <string id="UseManualLocPrompt">On = use the lat/lon below. Off = use watch GPS.</string>
+    <string id="ManualLatTitle">Manual Latitude</string>
+    <string id="ManualLatPrompt">Decimal degrees, e.g. 51.5074 for London. Positive = north, negative = south.</string>
+    <string id="ManualLonTitle">Manual Longitude</string>
+    <string id="ManualLonPrompt">Decimal degrees, e.g. -0.1278 for London. Positive = east, negative = west.</string>
+</strings>

@@ -1,0 +1,38 @@
+# Private developer key — must never be pushed to GitHub.
+# Anyone with this key can sign apps as you.
+developer_key.der
+developer_key.pem
+*.der
+*.pem
+
+# Build artifacts
+*.prg
+*.prg.debug.xml
+Sailor-settings.json
+Sailor-fenix8-settings.json
+Sailor-friend-settings.json
+Sailor-friend.prg
+SimpleDigital.prg
+
+# Monkey C intermediate output
+gen/
+internal-mir/
+external-mir/
+
+# IDE / OS
+.idea/
+.DS_Store
+*.iml
+
+# Python (icon generator tooling)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local Claude state
+.claude/
+
+# Scratch / temporary
+/tmp/
+*.log

@@ -1,0 +1,48 @@
+name: Tide question
+description: The tide sub-dial isn't showing what you expect.
+title: "[Tide]: "
+labels: ["tide"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The tide sub-dial has three error glyphs. Please check the matching FAQ entry first — most "tide not working" questions are already answered:
+
+        - **Key icon** → [The tide dial shows a key icon](https://github.com/theSmaw/sailor/blob/main/FAQ.md#the-tide-dial-shows-a-key-icon-what-do-i-do)
+        - **Wave icon** → [The tide dial shows a wave icon](https://github.com/theSmaw/sailor/blob/main/FAQ.md#the-tide-dial-shows-a-wave-icon)
+        - **Hourglass icon** → [The tide dial shows an hourglass icon](https://github.com/theSmaw/sailor/blob/main/FAQ.md#the-tide-dial-shows-an-hourglass-icon)
+
+        If the FAQ didn't answer it, please fill in the fields below.
+  - type: dropdown
+    id: dial-state
+    attributes:
+      label: What does the tide dial currently show?
+      options:
+        - A key icon
+        - A wave icon
+        - An hourglass icon
+        - A tide height and time, but the data looks wrong
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Rough location
+      description: City or nearest harbour is enough. Needed to cross-check against Stormglass coverage.
+      placeholder: "e.g. Portsmouth, UK"
+    validations:
+      required: true
+  - type: textarea
+    id: key-status
+    attributes:
+      label: Have you added a Stormglass API key?
+      description: In Garmin Connect Mobile → Sailor → Settings → Stormglass API Key. Please just answer yes/no — do not paste the key itself here.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Anything else we should know?
+    validations:
+      required: false

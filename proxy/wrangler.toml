@@ -1,0 +1,20 @@
+# Cloudflare Worker config for the Sailor tide proxy.
+# Deploy with: wrangler deploy
+# First-time setup is in README.md.
+
+name = "sailor-tide-proxy"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# Rate-limit counters and the location cache share one KV namespace.
+# Create it once with:
+#   wrangler kv namespace create TIDE_CACHE
+# then paste the returned id in place of FILL_ME_IN below.
+[[kv_namespaces]]
+binding = "TIDE_CACHE"
+id = "e4e878dbf8024db1b13026933091027b"
+
+# Secrets (NOT committed). Set after first deploy with:
+#   wrangler secret put STORMGLASS_KEY
+# Workers free plan: 100,000 req/day — ample for thousands of watchfaces
+# given the 12 h grid-cell cache.

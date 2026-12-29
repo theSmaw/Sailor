@@ -1,0 +1,14 @@
+<settings>
+    <setting propertyKey="@Properties.StormglassApiKey" title="@Strings.ApiKeyTitle" prompt="@Strings.ApiKeyPrompt">
+        <settingConfig type="alphaNumeric" />
+    </setting>
+    <setting propertyKey="@Properties.UseManualLocation" title="@Strings.UseManualLocTitle" prompt="@Strings.UseManualLocPrompt">
+        <settingConfig type="boolean" />
+    </setting>
+    <setting propertyKey="@Properties.ManualLat" title="@Strings.ManualLatTitle" prompt="@Strings.ManualLatPrompt">
+        <settingConfig type="numeric" min="-90" max="90" />
+    </setting>
+    <setting propertyKey="@Properties.ManualLon" title="@Strings.ManualLonTitle" prompt="@Strings.ManualLonPrompt">
+        <settingConfig type="numeric" min="-180" max="180" />
+    </setting>
+</settings>

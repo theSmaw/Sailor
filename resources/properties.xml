@@ -1,0 +1,6 @@
+<properties>
+    <property id="StormglassApiKey" type="string"></property>
+    <property id="UseManualLocation" type="boolean">false</property>
+    <property id="ManualLat" type="float">0.0</property>
+    <property id="ManualLon" type="float">0.0</property>
+</properties>
