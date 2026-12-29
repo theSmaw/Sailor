@@ -2,7 +2,7 @@
 
 **Version:** 1.0
 **Effective date:** 2026-12-28
-**Canonical URL:** _to be populated once GitHub Pages is live — this file is the source of truth_
+**Canonical URL:** https://thesmaw.github.io/Sailor/PRIVACY
 
 ## TL;DR
 
@@ -62,4 +62,4 @@ If Sailor's data behaviour changes materially — for example, if a server-side 
 
 Issues, questions, or privacy concerns:
 - Open an issue on the project's GitHub repository, or
-- `<SUPPORT_URL>` _(to be populated when the public support channel is set up)_
+- https://thesmaw.github.io/Sailor/SUPPORT

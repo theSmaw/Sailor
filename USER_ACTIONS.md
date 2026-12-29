@@ -13,63 +13,9 @@ side.
 
 ---
 
-## 1. GitHub: create the public repo `theSmaw/Sailor` ☐
+## 1-4. GitHub repo, Pages, URL placeholders ☒ (done 2026-12-29)
 
-**Why only you:** your account.
-
-**Steps:**
-1. On github.com → New repository → name `sailor` → Public → no README (we have docs already) → Create.
-2. Locally, in `/Users/bensmawfield/WebstormProjects/watch`:
-   ```bash
-   git init
-   git add .
-   git status            # <- review before committing!
-   git commit -m "Initial import: Sailor v1.0"
-   git branch -M main
-   git remote add origin git@github.com:theSmaw/Sailor.git
-   git push -u origin main
-   ```
-3. **Before pushing: confirm `git status` does NOT list `developer_key.der` or `developer_key.pem`.** The `.gitignore` I added should keep both out, but check anyway — a leaked private key lets anyone sign apps as you.
-
-**Unlocks:** steps 2-4 and submission requirements for store listing URLs.
-
----
-
-## 2. GitHub: enable Pages ☐
-
-**Why only you:** your repo settings.
-
-**Steps:**
-1. `theSmaw/Sailor` → Settings → Pages.
-2. Source: **Deploy from a branch** → **main** → **/(root)** → Save.
-3. Wait ~1-2 min, then verify these URLs load:
-   - `https://thesmaw.github.io/Sailor/FAQ`
-   - `https://thesmaw.github.io/Sailor/PRIVACY`
-   - `https://thesmaw.github.io/Sailor/SUPPORT`
-
-**Unlocks:** final URLs for the store listing (step 4).
-
----
-
-## 3. Create one commit with `.gitignore` sanity-check ☒ (I did this)
-
-Confirmed: the `.gitignore` excludes `*.der`, `*.pem`, `*.prg`, build-intermediate folders, and local state. Nothing else to do.
-
----
-
-## 4. Fill the three URL placeholders in STORE_LISTING.md ☐
-
-**Why only you:** the GitHub Pages URL isn't live until step 2 completes.
-
-Edit [`STORE_LISTING.md`](STORE_LISTING.md), replacing:
-
-| Placeholder | Fill with |
-|---|---|
-| `<WEBSITE_URL>` | `https://github.com/theSmaw/Sailor` |
-| `<PRIVACY_URL>` | `https://thesmaw.github.io/Sailor/PRIVACY` |
-| `<SUPPORT_URL>` | `https://thesmaw.github.io/Sailor/SUPPORT` |
-
-Also edit [`PRIVACY.md`](PRIVACY.md) — fill in `<SUPPORT_URL>` (same value as above) and the "Canonical URL" line (`https://thesmaw.github.io/Sailor/PRIVACY`).
+Public repo live at <https://github.com/theSmaw/Sailor>. GitHub Pages serving FAQ/PRIVACY/SUPPORT at `https://thesmaw.github.io/Sailor/*`. All URL placeholders in STORE_LISTING.md and PRIVACY.md replaced with real URLs.
 
 ---
 

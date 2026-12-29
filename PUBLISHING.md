@@ -70,8 +70,8 @@ Early in parallel: dev account + support channel + donation URL. Store listing c
 - ☒ Decide final launch pricing model — free + donation URL.
 - ☐ Finalize Garmin Developer account (profile — tax info not needed for free+donation).
 - ☐ Set up donation URL (PayPal.me / Ko-fi / Buy Me a Coffee / Stripe) and test end-to-end.
-- ◐ Set up user support channel — [`FAQ.md`](/Users/bensmawfield/WebstormProjects/watch/FAQ.md), [`SUPPORT.md`](/Users/bensmawfield/WebstormProjects/watch/SUPPORT.md), and three GitHub issue templates in [`.github/ISSUE_TEMPLATE/`](/Users/bensmawfield/WebstormProjects/watch/.github/ISSUE_TEMPLATE/) all drafted. Final step on your side: create a public `theSmaw/Sailor` GitHub repo, push these files, enable GitHub Pages so FAQ/PRIVACY/SUPPORT render, then update `<SUPPORT_URL>` and `<PRIVACY_URL>` in STORE_LISTING.md.
-- ☒ Draft store listing copy — [`STORE_LISTING.md`](/Users/bensmawfield/WebstormProjects/watch/STORE_LISTING.md). Ready-to-paste text for every portal field; three URL placeholders (`<WEBSITE_URL>`, `<SUPPORT_URL>`, `<PRIVACY_URL>`) to fill in at submission.
+- ☒ Set up user support channel — public repo [theSmaw/Sailor](https://github.com/theSmaw/Sailor) live, GitHub Pages serving FAQ/PRIVACY/SUPPORT at `https://thesmaw.github.io/Sailor/*`. Issue templates active.
+- ☒ Draft store listing copy — [`STORE_LISTING.md`](/Users/bensmawfield/WebstormProjects/watch/STORE_LISTING.md). All three URLs resolved; copy is ready to paste into the Connect IQ developer portal at submission time.
 - ☐ Submit to Connect IQ Store, iterate on reviewer feedback.
 
 ## 7. Post-launch

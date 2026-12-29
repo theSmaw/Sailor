@@ -5,13 +5,13 @@ v1.0, drafted 2026-12-28.
 
 ---
 
-## Placeholders to fill in before submission
+## URLs (resolved 2026-12-29)
 
-| Field | Status | Fill with |
-|---|---|---|
-| `<WEBSITE_URL>` | TODO | GitHub repo or project page (optional field on the portal). |
-| `<SUPPORT_URL>` | TODO (task #17 — fill once repo created) | `https://github.com/theSmaw/Sailor/blob/main/SUPPORT.md` once the repo exists. |
-| `<PRIVACY_URL>` | TODO | Public HTTPS URL of `PRIVACY.md` once GitHub Pages is live. |
+| Field | Value |
+|---|---|
+| Website | https://github.com/theSmaw/Sailor |
+| Support | https://thesmaw.github.io/Sailor/SUPPORT |
+| Privacy Policy | https://thesmaw.github.io/Sailor/PRIVACY |
 
 Donation link is **not** included in v1.0 per the decision in PUBLISHING.md §6. Keep it in the GitHub README; revisit for v1.1.
 
@@ -90,7 +90,7 @@ connected.
 Privacy
 Sailor runs on your watch. The only off-device call is to stormglass.io
 with your own key when the tide refresh runs (roughly every six hours).
-Full details at <PRIVACY_URL>.
+Full details at https://thesmaw.github.io/Sailor/PRIVACY.
 
 Credits
 Launcher icon uses the Material Symbols Outlined anchor glyph from
@@ -142,9 +142,9 @@ Suggested set, strongest first. The portal has a small cap — if it takes 5-6, 
 
 | Portal field | Value |
 |---|---|
-| Website | `<WEBSITE_URL>` |
-| Support | `<SUPPORT_URL>` |
-| Privacy Policy | `<PRIVACY_URL>` |
+| Website | https://github.com/theSmaw/Sailor |
+| Support | https://thesmaw.github.io/Sailor/SUPPORT |
+| Privacy Policy | https://thesmaw.github.io/Sailor/PRIVACY |
 
 ## Icon
 
@@ -175,4 +175,4 @@ Google's Material Design Icons, licensed under Apache License 2.0.
 - The one external endpoint is `https://api.stormglass.io/v2/tide/extremes/point`, called with the user-supplied key from `Properties.StormglassApiKey`. Code path: `source/TideBackground.mc`.
 - All features work on-device without the key except the tide sub-dial, which falls back to a wave glyph.
 - AMOLED burn-in: `drawAlwaysOn` applies a 1 px rigid-body shift that cycles through 8 positions every 15 min (2 h cycle). See `source/SailingView.mc`.
-- Privacy policy at `<PRIVACY_URL>` discloses the single off-device call, local-storage keys (`tide`, `lat`, `lon`), and absence of analytics/telemetry.
+- Privacy policy at https://thesmaw.github.io/Sailor/PRIVACY discloses the single off-device call, local-storage keys (`tide`, `lat`, `lon`), and absence of analytics/telemetry.
