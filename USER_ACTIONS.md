@@ -19,7 +19,7 @@ Public repo live at <https://github.com/theSmaw/Sailor>. GitHub Pages serving FA
 
 ---
 
-## 5. Garmin: finalize Developer account (publishing #15) ☐
+## 5. Garmin: finalize Developer account (publishing #15) ☒ (done 2026-12-29)
 
 **Why only you:** your Garmin account + ID verification.
 

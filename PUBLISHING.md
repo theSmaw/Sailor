@@ -68,7 +68,7 @@ Can run in parallel with code work.
 Early in parallel: dev account + support channel + donation URL. Store listing copy last.
 
 - ☒ Decide final launch pricing model — free + donation URL.
-- ☐ Finalize Garmin Developer account (profile — tax info not needed for free+donation).
+- ☒ Finalize Garmin Developer account — display name `theSmaw` registered, publisher dashboard active at <https://apps.garmin.com/developer/dashboard>. Per-app website/support URLs are entered at upload time.
 - ☐ Set up donation URL (PayPal.me / Ko-fi / Buy Me a Coffee / Stripe) and test end-to-end.
 - ☒ Set up user support channel — public repo [theSmaw/Sailor](https://github.com/theSmaw/Sailor) live, GitHub Pages serving FAQ/PRIVACY/SUPPORT at `https://thesmaw.github.io/Sailor/*`. Issue templates active.
 - ☒ Draft store listing copy — [`STORE_LISTING.md`](/Users/bensmawfield/WebstormProjects/watch/STORE_LISTING.md). All three URLs resolved; copy is ready to paste into the Connect IQ developer portal at submission time.
