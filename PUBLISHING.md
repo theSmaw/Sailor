@@ -60,8 +60,8 @@ TESTING.md is the reference doc; the simulator pass must pass before daily-drive
 
 Can run in parallel with code work.
 
-- ☐ Font & asset license audit (should pass — all drawn or Garmin-provided).
-- ☐ Draft + host privacy policy on a public HTTPS URL (required by Garmin).
+- ☒ Font & asset license audit — [`LICENSES.md`](/Users/bensmawfield/WebstormProjects/watch/LICENSES.md). Launcher-icon glyph is Material Symbols Outlined ⚓ (Google, Apache 2.0); fonts are Garmin SDK-provided; dial background is programmatically generated.
+- ☒ Draft + host privacy policy — [`PRIVACY.md`](/Users/bensmawfield/WebstormProjects/watch/PRIVACY.md) live at <https://thesmaw.github.io/Sailor/PRIVACY>.
 
 ## 6. Account & publishing
 
