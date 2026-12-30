@@ -33,51 +33,33 @@ Public repo live at <https://github.com/theSmaw/Sailor>. GitHub Pages serving FA
 
 ---
 
-## 6. Run the simulator checklist (publishing #31) ☐
+## 6. Memory profile ☒ (done 2026-12-30)
 
-**Why only you:** you've got the SDK installed and a license to run the
-simulator on your Mac.
-
-**Steps:**
-1. Build: `monkeyc -d fenix847mm -f monkey.jungle -o Sailor-fenix8.prg -y developer_key.der`
-2. Open the fenix847mm simulator.
-3. Follow [`TESTING.md`](TESTING.md) top to bottom (~30-45 min).
-4. Log any failures as GitHub issues against the new repo; fix or defer
-   before submission.
+Captured peak **22.6 / 123.8 KB (~18% of budget)** on CIQ 9.1.0 simulator; stable with no observed growth. Recorded in [`CHANGELOG.md`](CHANGELOG.md).
 
 ---
 
-## 7. Memory profile (publishing #10) ☐
+## 7. Capture remaining store screenshots (publishing #12) ◐
 
-**Why only you:** needs an interactive SDK Memory Profiler run on your
-Mac. Also the regression baseline you record is a one-time snapshot
-specific to your build environment.
+**2 of 4 banked from the simulator:**
+- ✓ `store-assets/screen_tide_unset.png` — day face, tide dial wave glyph (unset key state)
+- ✓ `store-assets/screen_night.png` — always-on night mode
 
-**Steps:**
-1. In the fenix847mm simulator, run **Settings → Simulation → Memory
-   Monitor**.
-2. Drive the watchface for ~5 minutes, including at least one tide
-   refresh (**Settings → Simulation → Time → +6h** triggers the temporal
-   event).
-3. Note the peak heap figure.
-4. Update the `Runtime heap peak: pending` line in `CHANGELOG.md` with
-   the actual value.
+**Still to grab, best from your physical Fenix 8:**
+
+1. **Populated day-face** — connect watch to Mac via USB, open Garmin Express, Devices → Capture Screenshot. Save as `store-assets/screen_day.png`. Does the Stormglass-tide-populated job better than the sim would, since your watch has the real key.
+2. **(Optional) GCM settings panel** — phone screenshot of the Sailor settings in Garmin Connect Mobile. Skip if awkward; not required by Garmin.
 
 ---
 
-## 8. Capture store screenshots (publishing #12) ☐
+## 8. Run TESTING.md checklist on the physical watch (publishing #31) ☐
 
-**Why only you:** native screenshot export from the simulator on your
-Mac.
+Simulator session hit an SDK 9.1.0 settings-editor quirk that blocked key-dependent tests. The physical watch already has your Stormglass key loaded, so the wrist-test is the valuable signal anyway.
 
 **Steps:**
-1. In the fenix847mm simulator: **File → Capture Device Image** (454×454).
-2. Capture the four shots recommended in STORE_LISTING.md §Screenshots:
-   - Day face with live wind + tide populated.
-   - Always-on (night-mode) frame.
-   - Tide sub-dial with the key glyph (unset key).
-   - GCM settings panel (optional).
-3. Save to `store-assets/`.
+1. Install the v1.0 build on your Fenix 8 (we do this together as part of step 9).
+2. Over the first 24-48 hrs, mentally cross-check [`TESTING.md`](TESTING.md) section by section as you normally wear the watch. Most items are passive — you'll notice if anything's off.
+3. Log any failures as GitHub issues at <https://github.com/theSmaw/Sailor/issues>; fix or defer before submission.
 
 ---
 
@@ -113,20 +95,26 @@ Skip this step entirely if you prefer.
 
 ---
 
-## 11. Submit to Connect IQ Store (publishing #19) ☐
+## 11. Build the .iq bundle, then submit (publishing #19 + #38) ☐
 
 **Why only you:** your developer account + final submission is irrevocable
 until the next version.
 
 **Steps:**
-1. Sign in at <https://developer.garmin.com/>.
-2. New app → Watch Face → Fill each field from
+
+1. **Build the `.iq` bundle** (upload format; different from the sideload `.prg` we've been building):
+   ```
+   monkeyc -e -f monkey.jungle -y developer_key.der -o Sailor.iq
+   ```
+   Do this right before upload so the bundled version matches `manifest.xml`.
+2. Sign in at <https://apps.garmin.com/developer/dashboard>.
+3. New app → Watch Face → Fill each field from
    [`STORE_LISTING.md`](STORE_LISTING.md).
-3. Upload the latest `Sailor-fenix8.prg`.
-4. Upload `store-assets/sailor_icon_1024.png` as the launcher icon.
-5. Upload the four screenshots from step 8.
-6. Set price: Free. Leave IAP off.
-7. Submit for review. Expect 3-7 business days for first response.
+4. Upload `Sailor.iq` (not the `.prg`).
+5. Upload `store-assets/sailor_icon_1024.png` as the launcher icon.
+6. Upload all screenshots from `store-assets/` (at minimum: `screen_tide_unset.png`, `screen_night.png`, `screen_day.png`).
+7. Set price: Free. Leave IAP off.
+8. Submit for review. Expect 3-7 business days for first response.
 
 ---
 

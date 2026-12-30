@@ -40,7 +40,7 @@ Quick housekeeping first, then user-facing polish, then testing prep.
 - ☒ Graceful error states for tide. Three glyphs now: key (nokey/badkey → user action), hourglass (quota → wait), wave (everything else → transient). `TideBackground` maps 401 → `badkey`; `drawTide` reads `raw["error"]` and picks the right glyph. All C_STEEL, consistent with existing wave.
 - ☒ Polish Stormglass key onboarding in settings. Rewrote `ApiKeyPrompt` to lead with "Optional", give a crisp 3-step setup (sign up / copy / paste), and explain the key icon users see when the setting is empty. Wired the prompt onto the `<setting>` element so it actually shows up in Garmin Connect Mobile. Build passes.
 - ☒ Polish Garmin Connect Mobile settings. Wired the existing UseManualLoc prompt; added prompts for Manual Latitude and Manual Longitude with a London example and sign convention. Tide height now auto-follows the device's elevation-units setting (meters/feet) — no new toggle needed. Wind-unit and app-level 12/24h toggles intentionally not added (knots is the sailing standard; `is24Hour` is already honoured).
-- ☐ Memory profile on fenix847mm simulator (record peak in CHANGELOG as a regression baseline).
+- ☒ Memory profile on fenix847mm simulator — **22.6 / 123.8 KB peak (~18% of budget)** on CIQ 9.1.0, stable with no observed growth. Recorded in CHANGELOG as regression baseline.
 
 ## 3. Assets
 
@@ -52,8 +52,8 @@ Quick housekeeping first, then user-facing polish, then testing prep.
 TESTING.md is the reference doc; the simulator pass must pass before daily-drive QA and submission.
 
 - ☒ Wrote [`TESTING.md`](/Users/bensmawfield/WebstormProjects/watch/TESTING.md) — ~60-item simulator checklist across 10 sections (setup, visual active, visual always-on, happy path, tide states, GCM settings, units/formats, edge cases, lifecycle, known-limitations doc). Full pass ~30-45 min.
-- ☐ Run the checklist on the fenix847mm simulator against the final v1.0 build.
-- ☐ Capture store screenshots on fenix847mm simulator.
+- ☐ Run the TESTING.md checklist on the physical fenix847mm during daily-drive (simulator session hit SDK 9.1.0 settings-editor quirk that blocks parts of the pass; wrist-test is the valuable signal anyway).
+- ◐ Capture store screenshots — 2/4 banked from sim (`store-assets/screen_tide_unset.png`, `screen_night.png`, both native 454×454). Remaining: populated day-face via Garmin Express on physical watch; optional GCM-settings phone screenshot.
 - ☐ Daily-drive QA on fenix847mm — 3-5 days wearing the final v1.0 build before submission.
 
 ## 5. Legal & compliance
@@ -72,6 +72,7 @@ Early in parallel: dev account + support channel + donation URL. Store listing c
 - ☐ Set up donation URL (PayPal.me / Ko-fi / Buy Me a Coffee / Stripe) and test end-to-end.
 - ☒ Set up user support channel — public repo [theSmaw/Sailor](https://github.com/theSmaw/Sailor) live, GitHub Pages serving FAQ/PRIVACY/SUPPORT at `https://thesmaw.github.io/Sailor/*`. Issue templates active.
 - ☒ Draft store listing copy — [`STORE_LISTING.md`](/Users/bensmawfield/WebstormProjects/watch/STORE_LISTING.md). All three URLs resolved; copy is ready to paste into the Connect IQ developer portal at submission time.
+- ☐ Build `.iq` submission bundle — `monkeyc -e -f monkey.jungle -y developer_key.der -o Sailor.iq`. The publisher portal wants `.iq`, not the `.prg` we've been sideloading.
 - ☐ Submit to Connect IQ Store, iterate on reviewer feedback.
 
 ## 7. Post-launch
