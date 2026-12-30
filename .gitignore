@@ -36,3 +36,6 @@ venv/
 # Scratch / temporary
 /tmp/
 *.log
+
+# Raw wrist-captured screenshot exports; chosen final lives in store-assets/
+store-assets/raw-screenshots/

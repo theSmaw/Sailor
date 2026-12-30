@@ -53,7 +53,7 @@ TESTING.md is the reference doc; the simulator pass must pass before daily-drive
 
 - ☒ Wrote [`TESTING.md`](/Users/bensmawfield/WebstormProjects/watch/TESTING.md) — ~60-item simulator checklist across 10 sections (setup, visual active, visual always-on, happy path, tide states, GCM settings, units/formats, edge cases, lifecycle, known-limitations doc). Full pass ~30-45 min.
 - ☐ Run the TESTING.md checklist on the physical fenix847mm during daily-drive (simulator session hit SDK 9.1.0 settings-editor quirk that blocks parts of the pass; wrist-test is the valuable signal anyway).
-- ◐ Capture store screenshots — 2/4 banked from sim (`store-assets/screen_tide_unset.png`, `screen_night.png`, both native 454×454). Remaining: populated day-face via Garmin Express on physical watch; optional GCM-settings phone screenshot.
+- ☒ Capture store screenshots — 3 banked, all native 454×454: `store-assets/screen_day.png` (populated day face, wrist-captured 2026-12-30), `screen_night.png` (always-on), `screen_tide_unset.png` (unset-key state). GCM-settings phone screenshot deferred — not required by Garmin.
 - ☐ Daily-drive QA on fenix847mm — 3-5 days wearing the final v1.0 build before submission.
 
 ## 5. Legal & compliance

@@ -39,16 +39,14 @@ Captured peak **22.6 / 123.8 KB (~18% of budget)** on CIQ 9.1.0 simulator; stabl
 
 ---
 
-## 7. Capture remaining store screenshots (publishing #12) ◐
+## 7. Capture store screenshots (publishing #12) ☒ *(done 2026-12-30)*
 
-**2 of 4 banked from the simulator:**
-- ✓ `store-assets/screen_tide_unset.png` — day face, tide dial wave glyph (unset key state)
-- ✓ `store-assets/screen_night.png` — always-on night mode
+Three 454×454 screenshots banked in `store-assets/`:
+- ✓ `screen_day.png` — populated day face, wrist-captured via on-watch Screenshot button (Settings → System → Screenshot) and pulled via OpenMTP.
+- ✓ `screen_night.png` — always-on night mode (sim capture).
+- ✓ `screen_tide_unset.png` — day face in unset-key state (sim capture).
 
-**Still to grab, best from your physical Fenix 8:**
-
-1. **Populated day-face** — connect watch to Mac via USB, open Garmin Express, Devices → Capture Screenshot. Save as `store-assets/screen_day.png`. Does the Stormglass-tide-populated job better than the sim would, since your watch has the real key.
-2. **(Optional) GCM settings panel** — phone screenshot of the Sailor settings in Garmin Connect Mobile. Skip if awkward; not required by Garmin.
+GCM settings phone screenshot deferred — not required by Garmin; revisit post-launch if useful.
 
 ---
 
