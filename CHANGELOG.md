@@ -55,7 +55,7 @@ Captured from `monkeyc --build-stats`. Future releases should match or beat thes
 | Background | 1,498 B | 725 B |
 
 - Total PRG size (with resources): **342,492 B** (~334 KB). Dominated by `dial_bg.png`.
-- Runtime heap peak: **pending** — needs the CIQ simulator's Memory Profiler run against this build.
+- Runtime heap peak: **22.6 / 123.8 KB (~18% of budget)** — measured on the CIQ 9.1.0 simulator with weather, wind, pressure, HR null and tide error=noloc. No observed growth over the capture window; stable at the baseline.
 
 ### Known limitations
 - A watchface cannot power on the GPS — sun and tide features need a recent GPS fix from any other on-watch use (activity, widget, etc.).
