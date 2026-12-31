@@ -20,9 +20,9 @@ All notable changes to the Sailor watchface.
 - Temperature now honours the device's Celsius/Fahrenheit setting (previously always showed the Celsius number regardless). Fahrenheit devices now see the converted value.
 - Sun event time now rolls over correctly: between today's sunset and midnight, we show *tomorrow's* sunrise instead of today's past sunset.
 
-## [1.0.0] — pending Connect IQ Store release
+## [1.0.0] — 2026-12-31
 
-Initial public release.
+Initial public release. Approved by Garmin < 24 h after submission. Live at <https://apps.garmin.com/en-US/apps/85b589dc-5ef4-4482-8375-9f3b1d88d455>.
 
 ### Features
 - Classic analog dial over a dithered navy gradient with railroad minute track and applied baton hour markers.
