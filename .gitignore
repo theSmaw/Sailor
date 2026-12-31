@@ -8,6 +8,7 @@ developer_key.pem
 # Build artifacts
 *.prg
 *.prg.debug.xml
+*.iq
 Sailor-settings.json
 Sailor-fenix8-settings.json
 Sailor-friend-settings.json
